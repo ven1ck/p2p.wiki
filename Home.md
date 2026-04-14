@@ -40,7 +40,7 @@
 
 ### Вариант 1: Готовый исполняемый файл
 
-1. Перейдите в раздел [Releases](https://github.com/ваш-username/ваш-репозиторий/releases)
+1. Перейдите в раздел [Releases](https://github.com/ven1ck/p2p/releases)
 2. Скачайте файл `FileTransfer.exe`
 3. Запустите файл двойным кликом
 4. При запросе брандмауэра разрешите доступ к частным сетям
@@ -309,6 +309,6 @@ XDG_SESSION_TYPE=x11 python gui.py
 
 Если вы обнаружили проблему или у вас есть предложение по улучшению:
 
-1. Перейдите в раздел [Issues](https://github.com/ваш-username/ваш-репозиторий/issues) на GitHub
+1. Перейдите в раздел [Issues](https://github.com/ven1ck/p2p/issues) на GitHub
 2. Нажмите "New Issue"
 3. Опишите проблему, шаги для воспроизведения и вашу конфигурацию (ОС, версия Python)
